@@ -2,33 +2,78 @@
 <html>
 <head>
     <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jim+Nightshade&display=swap" rel="stylesheet">
 </head>
 <body>
     <div class="container">
-        <h1>Game Scoreboard</h1>
+        <h1>Legends of Atilea</h1>
         <div class="score-section">
             <div>
-                <h3>HOME</h3>
-                <div>
-                    <h4 id="home-score">Score: 0</h4>
-                    <button onclick="addToScore('home', 1)">+1</button>
-                    <button onclick="addToScore('home', 2)">+2</button>
-                    <button onclick="addToScore('home', 3)">+3</button>
+                <div class="smallscore">
+                    <h3>Metal</h3>
+                    <div>
+                        <h4 id="metal-score"></h4>
+                        <button onclick="addToScore('metal', -1)">-</button>
+                        <button onclick="addToScore('metal', 1)">+</button>
+                    </div>
                 </div>
-                <div>
-                    <button onclick="resetScore('home')">Reset</button>
+                <div class="smallscore">
+                    <h3>Food</h3>
+                    <div>
+                        <h4 id="food-score"></h4>
+                        <button onclick="addToScore('food', -1)">-</button>
+                        <button onclick="addToScore('food', 1)">+</button>
+                    </div>
                 </div>
-            </div>
-            <div>
-                <h3>AWAY</h3>
-                <div>
-                    <h4 id="away-score">Score: 0</h4>
-                    <button onclick="addToScore('away', 1)">+1</button>
-                    <button onclick="addToScore('away', 2)">+2</button>
-                    <button onclick="addToScore('away', 3)">+3</button>
+                <div class="smallscore">
+                    <h3>Influence</h3>
+                    <div>
+                        <h4 id="influence-score"></h4>
+                        <button onclick="addToScore('influence', -1)">-</button>
+                        <button onclick="addToScore('influence', 1)">+</button>
+                    </div>
                 </div>
-                <div>
-                    <button onclick="resetScore('away')">Reset</button>
+                <div class="smallscore">
+                    <h3>Fuel</h3>
+                    <div>
+                        <h4 id="fuel-score"></h4>
+                        <button onclick="addToScore('fuel', -1)">-</button>
+                        <button onclick="addToScore('fuel', 1)">+</button>
+                    </div>
+                </div>
+                <div class="smallscore">
+                    <h3>Mana</h3>
+                    <div>
+                        <h4 id="mana-score"></h4>
+                        <button onclick="addToScore('mana', -1)">-</button>
+                        <button onclick="addToScore('mana', 1)">+</button>
+                    </div>
+                </div>
+                <div class="smallscore">
+                    <h3>Wealth</h3>
+                    <div>
+                        <h4 id="wealth-score"></h4>
+                        <button onclick="addToScore('wealth', -1)">-</button>
+                        <button onclick="addToScore('wealth', 1)">+</button>
+                    </div>
+                </div>
+                <div class="smallscore">
+                    <h3>Morale</h3>
+                    <div>
+                        <h4 id="morale-score"></h4>
+                        <button onclick="addToScore('morale', -1)">-</button>
+                        <button onclick="addToScore('morale', 1)">+</button>
+                    </div>
+                </div>
+                <div class="smallscore">
+                    <h3>Masonry</h3>
+                    <div>
+                        <h4 id="masonry-score"></h4>
+                        <button onclick="addToScore('masonry', -1)">-</button>
+                        <button onclick="addToScore('masonry', 1)">+</button>
+                    </div>
                 </div>
             </div>
         </div>

@@ -1,18 +1,25 @@
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #f5f5f5;
+    font-family: "Jim Nightshade", cursive;
+    font-weight: 400;
+    font-style: normal;
+    background:#210;
 }
 
 .container {
+    background:tan;
+    width:100%;
+    aspect-ratio:5/3;
+    border:solid calc(0.8vw + 4px ) #F9E2C3; 
+    border-image: url('https://res.cloudinary.com/ez-nettools/image/upload/v1635183100/parchment-hand-painted_zfdfpt.avif');
+    border-image-slice: 32 fill;
+    border-image-repeat: stretch;  
+    background-clip: padding-box;
     display: flex;
     flex-direction: column;
     align-items: center;
-    max-width: 600px;
+    max-width: 60%;
     margin: 50px auto;
-    background-color: #fff;
-    border-radius: 10px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
     padding: 20px;
 }
 
@@ -27,6 +34,7 @@ h1 {
     justify-content: space-between; /* To create space between sections */
     align-items: center; /* Align sections vertically in the center */
     width: 100%; /* Set the width to ensure full width of the container */
+    margin: auto;
 }
 
 .container > .score-section > div {
@@ -36,34 +44,50 @@ h1 {
 }
 
 h3 {
+    font-size: 2em;
     color: #555;
-    margin-bottom: 15px;
+    margin-bottom: 10%;
+    margin-top: 10%;
 }
 
 h4 {
-    color: #888;
+    color: #555;
+    font-size: 2em;
+    margin: 10% 0%;
 }
 
 button {
-    background-color: #4CAF50;
-    color: #fff;
-    border: none;
-    padding: 10px 20px;
+    font-family: "Jim Nightshade", cursive;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #ffffff00;
+    color: #555;
     text-align: center;
     text-decoration: none;
-    display: inline-block;
-    font-size: 16px;
-    border-radius: 5px;
+    font-size: 2em;
     cursor: pointer;
-    margin: 5px;
-    transition: background-color 0.3s ease;
+    margin: 1%;
+    padding: 0px 12%;
+    display: inline-block;
+    border: 0.08em solid #555;
+    border-radius: 30px 2px 30% 3px / 4px 10px 3px 30px;
 }
 
 button:hover {
-    background-color: #45a049;
+    border: 2px solid #444;
 }
 
 button:active {
-    background-color: #3e8e41;
+    border: 2px solid #444;
 }
 
+.smallscore {
+    display: inline-block;
+    width: 20%;
+    display: inline-block;
+    border: 0.2em solid #555;
+    border-radius: 30px 2px 30% 3px / 4px 10px 3px 30px;
+    margin: 1%;
+    padding: 1%;
+    padding-bottom: 2.5%;
+}
